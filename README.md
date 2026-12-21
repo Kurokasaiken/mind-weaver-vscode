@@ -133,7 +133,6 @@ Check that the API key is correct and that the model name is spelled exactly as 
 If you find Mind Weaver useful, consider supporting the project:
 
 - [GitHub Sponsors](https://github.com/sponsors/Kurokasaiken)
-- [Polar](https://polar.sh/Kurokasaiken)
 
 ## License
 
